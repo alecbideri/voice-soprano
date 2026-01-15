@@ -4,8 +4,11 @@ test.py
 dist/
 *.egg-info/
 .venv/
+venv/
 .task/
+.env
 BACKEND-SELECTION.md
 Taskfile.yml
 benchmark.py
 examples-backend.py
+response_*.wav
